@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.header {
+  text-align: center;
+  padding: 32px;
+}
+
+.row {
+  display: -ms-flexbox; /* IE10 */
+  display: flex;
+  -ms-flex-wrap: wrap; /* IE10 */
+  flex-wrap: wrap;
+  padding: 0 4px;
+}
+
+/* Create four equal columns that sits next to each other */
+.column {
+  -ms-flex: 25%; /* IE10 */
+  flex: 25%;
+  max-width: 25%;
+  padding: 0 4px;
+}
+
+.column img {
+  margin-top: 8px;
+  vertical-align: middle;
+  width: 100%;
+}
+
+/* Responsive layout - makes a two column-layout instead of four columns */
+@media screen and (max-width: 800px) {
+  .column {
+    -ms-flex: 50%;
+    flex: 50%;
+    max-width: 50%;
+  }
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .column {
+    -ms-flex: 100%;
+    flex: 100%;
+    max-width: 100%;
+  }
+}
+</style>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <h1>Fotogallery</h1>
+  
+</div>
+
+<!-- Photo Grid -->
+<div class="row"> 
+  <div class="column">
+    <img style="width:100%" class="pic" src="bilder/Falter.jpg" onmouseover="this.src='bilder/Guiletta.jpg'" onmouseout="this.src='Chrome.jpg'"/>
+    <img src="bilder/Tasche.jpg" style="width:100%">
+    <img src="bilder/Locanda.jpg" style="width:100%">
+    <img src="bilder/Barbara1.jpg" style="width:100%">
+    <img src="bilder/Barbara2.jpg" style="width:100%">
+    <img src="bilder/Essen1.jpg" style="width:100%">
+    <img src="bilder/Essen2.jpg" style="width:100%">
+    <img src="bilder/Kiel1.jpg" style="width:100%">
+    <img src="bilder/Danzig2.jpg" style="width:100%">
+    <img src="bilder/Danzig5.jpg" style="width:100%">
+    <img src="bilder/Danzig9.jpg" style="width:100%">
+    
+  </div>
+  <div class="column">
+    <img src="bilder/Guiletta.jpg" style="width:100%">
+    <img src="bilder/KalliBarbara.jpg" style="width:100%">
+    <img src="bilder/Wolken.jpg" style="width:100%">
+    <img src="bilder/Unwetter.jpg" style="width:100%">
+    <img src="bilder/Tomaten.jpg" style="width:100%">
+    <img src="bilder/CarmineS.jpg" style="width:100%">
+    <img src="bilder/Orfano.jpg" style="width:100%">
+    <img src="bilder/Mond.jpg" style="width:100%">
+    <img src="bilder/Kiel2.jpg" style="width:100%">
+    <img src="bilder/Oliva1.jpg" style="width:100%">
+    <img src="bilder/Danzig6.jpg" style="width:100%">
+    <img src="bilder/Zopot1.jpg" style="width:100%">
+    <img src="bilder/Zopot2.jpg" style="width:100%">
+    <img src="bilder/Schiff1.jpg" style="width:100%">
+    
+  </div>  
+  <div class="column">
+    
+    <img src="bilder/Taranto1.jpg" style="width:100%">
+    <img src="bilder/Taranto2.jpg" style="width:100%">
+    <img src="bilder/Taranto3.jpg" style="width:100%">
+    <img src="bilder/Taranto4.jpg" style="width:100%">
+    <img src="bilder/Taranto5.jpg" style="width:100%">
+    <img src="bilder/Taranto6.jpg" style="width:100%">
+    <img src="bilder/Strande.jpg" style="width:100%">
+    <img src="bilder/Danzig3.jpg" style="width:100%">
+    <img src="bilder/Danzig7.jpg" style="width:100%">
+    
+  </div>
+  <div class="column">
+    <img src="bilder/Taranto7.jpg" style="width:100%">
+    <img src="bilder/Taranto8.jpg" style="width:100%">
+    <img src="bilder/Taranto9.jpg" style="width:100%">
+    <img src="bilder/Lago2.jpg" style="width:100%">
+    <img src="bilder/Jause.jpg" style="width:100%">
+    <img src="bilder/Danzig1.jpg" style="width:100%">
+    <img src="bilder/Danzig4.jpg" style="width:100%">
+    <img src="bilder/Danzig8.jpg" style="width:100%">
+    <img src="bilder/Zopot3.jpg" style="width:100%">
+    <img src="bilder/Schiff2.jpg" style="width:100%">
+    <img src="bilder/Falter.jpg" style="width:100%"
+    
+  </div>
+</div>
+<map name="alt">
+  
+  <area target="_top" alt="neuer Link" title="neuer Link" href="C:\Users\khmkr\Desktop\webseite\bilder\CarmineS.jpg" coords="1,1060,3020,-1" shape="rect">
+
+
+  <area target="_top" alt="neuer Link" title="neuer Link" href="C:\Users\khmkr\Desktop\webseite\bilder\Danzig4.jpg" coords="4,4027,3023,2966" shape="rect">
+</map>
+
+</body>
+</html>

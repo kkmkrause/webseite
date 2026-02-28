@@ -1,0 +1,227 @@
+
+
+body {
+  /*background-color: #F0E5CF;*/
+    
+}
+h1{
+  color:rgb(15, 60, 75)
+}
+h3{
+  color:lightblue
+}
+hr {
+ border-style: none;
+ border-top-style: dotted;
+ border-color: gray;
+ border-width: 5px;
+ width: 10%;
+}
+.MK{
+  color: lightblue;
+}
+img {
+  border-radius: 90px;
+}
+p {
+  font-weight: bold;
+  color: lightblue;
+}
+
+.container {
+  position: relative;
+  width: 40%;
+}
+
+.image {
+  opacity: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: .5s ease, transform 1s linear;
+  backface-visibility: hidden;
+}
+.image:hover{
+  transform: rotate(360deg);
+}
+#pop-up{
+  position: relative;
+  top: 200px;
+  width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+#pop-up .container{
+  background: cornsilk;
+  padding: 30px;
+  position: absolute;
+  top: 50px;
+  width: 100%;
+  box-sizing: border-box;
+}
+#pop-up input{
+  padding: 10px;
+  border: 0;
+  border-radius: 10px 0 0 10px;
+  border: 1px solid #333;
+  font-size: 18px;
+}
+button{
+  padding: 10px;
+  border: 0;
+  color: #fff;
+  background: #333;
+  margin-left: -5px;
+  border-radius: 0 10px 10px 0;
+  border: 1px solid #333;
+  font-size: 18px;
+}
+.cross{
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #555;
+  color:  #ddd;
+  font-weight: bold;
+  width: 22px;
+  height: 22px;
+  text-align: center;
+  border-radius: 11px;
+}
+
+.middle {
+  transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.container:hover .image {
+  opacity: 0.3;
+}
+
+.container:hover .middle {
+  opacity: 1;
+}
+
+.text {
+  background-color: lightblue;
+  color: white;
+  font-size: 16px;
+  padding: 16px 32px;
+}
+
+
+
+#sample-list li::marker {
+	animation-name: example;
+  	animation-duration: 0.3s;
+  	animation-fill-mode: forwards;
+}
+
+#sample-list li:nth-child(1)::marker {
+	animation-delay: 0;
+}
+
+#sample-list li:nth-child(2)::marker {
+	animation-delay: 0.3s;
+}
+
+#sample-list li:nth-child(3)::marker {
+	animation-delay: 0.6s;
+}
+
+
+#sample-list li:nth-child(4)::marker {
+	animation-delay: 0.8s;
+
+}
+
+#sample-list li:nth-child(5)::marker {
+	animation-delay: 1s;
+}
+
+@keyframes example {
+	from {
+		font-size: 14px;
+	}
+	to {
+		font-size: 30px;
+	}
+}
+#pop-up{
+  top: -400px;
+  transform-origin: 10px 10px;
+  animation: drop 0.5s ease forwards,
+             swing 2s 3s ease forwards;
+}
+
+@keyframes drop{
+  0%{opacity: 0;}
+  70%{transform: translateY(700px)}
+  100%{transform:translateY(650px); opacity: 1;}
+}
+@keyframes swing{
+  0%{transform: translateY(650px) rotateZ(0deg)}
+  40%{transform: translateY(650px) rotateZ(90deg)}
+  70%{transform: translateY(650px) rotateZ(70deg)}
+  90%{transform: translateY(650px) rotateZ(75deg)}
+  100%{display: none;
+    opacity: 0;
+    transform: rotateX(90deg);
+  }
+}
+
+
+.bild{
+  padding: 10px;
+  border-radius: 20px;
+  position:absolute;
+  animation-name: move;
+  animation-duration: 6s;
+  animation-fill-mode: both;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: cubic-bezier(0,.63,1,.42);
+}
+@keyframes move{
+  from{transform: translateX(-1000px)}
+  to{ transform: translateX(1000px)}
+
+}
+.bild:nth-child(1){
+  left: 55%;
+}
+.bild:nth-child(2){
+  left: 50%;
+}
+
+.bild:nth-child(3){
+  left: 45%;
+}
+
+.bild:nth-child(4){
+  left: 60%;
+}
+
+.bild:nth-child(5){
+  left: 40%;
+}
+
+.bild:nth-child(){
+  left: 65%;
+}
+fieldset {
+  border-width: 5px;
+  color: #fff;
+  width: 30%;
+}
+legend {
+  padding:0 10px ;
+}
+#mail:invalid {background-color: lightcoral;}
+#mail:valid {background-color: lightseagreen;}
